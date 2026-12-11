@@ -116,17 +116,18 @@
       - The D-Pad shifts the head up and down and left and right.
       - The Y and A buttons shift the head forward and backward.
       - Pressing the right stick down zooms the view in, pressing the left stick down zooms out.
+      - The left shoulder button resets the view to the center and resets the zoom level.  
+        In order to achieve this, usually multiple actions must be performed:
+        - The relative virtual joystick axes that are mapped to looking around must be centered - this can be done via configuring two specialized actions called *Reset Joystick Axis* that target the respective virtual joystick axes.
+        - The in-game command(s) to center the view in all view axes must be fired.
+        - The in-game command to reset the zoom level must be fired.
 
       ##### Look Mode (*hold RB*):
       ![Basic Profile Look Mode](assets/svg/basic_profile_look_mode.svg)
 
       **Centering and changing views:**  
       The X button does two things:
-      1. As soon as the X button gets pressed the view is centered and the zoom level gets reset.  
-      In order to achieve this, usually multiple actions must be performed:
-          - The relative virtual joystick axes that are mapped to looking around must be centered - this can be done via configuring two specialized actions called *Reset Joystick Axis* that target the respective virtual joystick axes.
-          - The in-game command(s) to center the view in all view axes must be fired.
-          - The in-game command to reset the zoom level must be fired.
+      1. As soon as the X button gets pressed, the view is centered and the zoom level is reset - same as the left shoulder button in *Look Mode*.
       2. Holding down the X button will also activate *View Mode*:  
       In this mode, the D-Pad is used to switch between the main views, such as the cockpit view, external views or map view.
 
