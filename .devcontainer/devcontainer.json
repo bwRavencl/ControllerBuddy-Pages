@@ -1,0 +1,26 @@
+{
+  "name": "ControllerBuddy-Pages",
+  "image": "mcr.microsoft.com/devcontainers/ruby:3.4@sha256:344c22d9e71ff7297405ce493975c387a11399a2026ce8367f204a46878169af",
+  "appPort": [
+    "127.0.0.1:4000:4000",
+    "127.0.0.1:35729:35729"
+  ],
+  "forwardPorts": [
+    4000,
+    35729
+  ],
+  "portsAttributes": {
+    "4000": {
+      "label": "Jekyll Server",
+      "onAutoForward": "notify"
+    },
+    "35729": {
+      "label": "LiveReload",
+      "onAutoForward": "silent"
+    }
+  },
+  "runArgs": [
+    "--security-opt=no-new-privileges"
+  ],
+  "postCreateCommand": "bundle install"
+}
