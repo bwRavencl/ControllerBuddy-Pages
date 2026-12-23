@@ -107,7 +107,27 @@
       Mapping the controls in such a way makes profiles much more intuitive and natural to use.
 
       ##### Default Mode:
-      ![Basic Profile Default Mode](assets/svg/basic_profile_default_mode.svg)
+      <div id="basic-profile-default-mode" class="bordered"></div>
+      <script type="module">
+        import { renderControllerSvg } from "./assets/js/controller-svg.js";
+        renderControllerSvg("#basic-profile-default-mode", {
+          lefttrigger: "Left Brake",
+          leftshoulder: "Trim Mode",
+          lefty: "Throttle (relative)",
+          leftstick: "Mouse Mode",
+          leftx: "Yaw",
+          dpup: "Air Brake",
+          dpleft: "Flaps Up",
+          dpdown: "Gear",
+          dpright: "Flaps Down",
+          righty: "Pitch",
+          rightstick: "On-Screen Keyboard Mode",
+          rightx: "Roll",
+          x: "Reset View + View Mode",
+          rightshoulder: "Look Mode",
+          righttrigger: "Right Brake",
+        }, { title: "Basic Profile Default Mode" });
+      </script>
 
       **Looking around**:  
       Pressing and holding the right shoulder button activates *Look Mode*:
@@ -123,7 +143,23 @@
         - The in-game command to reset the zoom level must be fired.
 
       ##### Look Mode (*hold RB*):
-      ![Basic Profile Look Mode](assets/svg/basic_profile_look_mode.svg)
+      <div id="basic-profile-look-mode" class="bordered"></div>
+      <script type="module">
+        import { renderControllerSvg } from "./assets/js/controller-svg.js";
+        renderControllerSvg("#basic-profile-look-mode", {
+          leftshoulder: "Reset View",
+          lefty: "Bob Head (relative)",
+          leftstick: "Zoom Out",
+          leftx: "Turn Head (relative)",
+          dpup: "Move Head Up",
+          dpleft: "Move Head Left",
+          dpdown: "Move Head Down",
+          dpright: "Move Head Right",
+          rightstick: "Zoom In",
+          a: "Move Head Backward",
+          y: "Move Head Forward",
+        }, { title: "Basic Profile Look Mode" });
+      </script>
 
       **Centering and changing views:**  
       The X button does two things:
@@ -132,7 +168,16 @@
       In this mode, the D-Pad is used to switch between the main views, such as the cockpit view, external views or map view.
 
       ##### View Mode (*hold X*):
-      ![Basic Profile View Mode](assets/svg/basic_profile_view_mode.svg)
+      <div id="basic-profile-view-mode" class="bordered"></div>
+      <script type="module">
+        import { renderControllerSvg } from "./assets/js/controller-svg.js";
+        renderControllerSvg("#basic-profile-view-mode", {
+          dpup: "Cockpit View",
+          dpleft: "External View",
+          dpdown: "Map View",
+          dpright: "Flyby View",
+        }, { title: "Basic Profile View Mode" });
+      </script>
 
       **Trimming the aircraft:**  
       Pressing and holding the left shoulder button activates *Trim Mode*.
@@ -142,7 +187,18 @@
       Instead, the left shoulder button should simply be mapped to a *Force Trim* command, if available.
 
       ##### Trim Mode (*hold LB*):
-      ![Basic Profile Trim Mode](assets/svg/basic_profile_trim_mode.svg)
+      <div id="basic-profile-trim-mode" class="bordered"></div>
+      <script type="module">
+        import { renderControllerSvg } from "./assets/js/controller-svg.js";
+        renderControllerSvg("#basic-profile-trim-mode", {
+          dpup: "Trim Pitch Down",
+          dpleft: "Trim Roll Left",
+          dpdown: "Trim Pitch Up",
+          dpright: "Trim Roll Right",
+          b: "Trim Yaw Right",
+          x: "Trim Yaw Left",
+        }, { title: "Basic Profile Trim Mode" });
+      </script>
 
       **Controlling the mouse:**  
       *Mouse Mode* allows you to control basic mouse functions with your gamepad.
@@ -156,7 +212,19 @@
       - Pressing D-Pad up or down scrolls up or down
 
       ##### Mouse Mode (*toggled by pressing left stick*):
-      ![Basic Profile Mouse Mode](assets/svg/basic_profile_mouse_mode.svg)
+      <div id="basic-profile-mouse-mode" class="bordered"></div>
+      <script type="module">
+        import { renderControllerSvg } from "./assets/js/controller-svg.js";
+        renderControllerSvg("#basic-profile-mouse-mode", {
+          back: "Middle Mouse Button",
+          lefttrigger: "Left Mouse Button",
+          lefty: "Mouse y-Axis",
+          leftx: "Mouse x-Axis",
+          dpup: "Scroll Up",
+          dpdown: "Scroll Down",
+          righttrigger: "Right Mouse Button",
+        }, { title: "Basic Profile Mouse Mode" });
+      </script>
 
       **Generic keyboard inputs:**  
       Pressing down the right stick toggles *On-Screen Keyboard Mode* on and off.
@@ -169,7 +237,18 @@
       When the *On-Screen Keyboard Mode* is exited by pressing down the right stick, all locked keys are automatically released.
 
       ##### On-Screen Keyboard Mode (*toggled by pressing right stick*):
-      ![Basic Profile On-Screen Keyboard Mode](assets/svg/basic_profile_on_screen_keyboard_mode.svg)
+      <div id="basic-profile-on-screen-keyboard-mode" class="bordered"></div>
+      <script type="module">
+        import { renderControllerSvg } from "./assets/js/controller-svg.js";
+        renderControllerSvg("#basic-profile-on-screen-keyboard-mode", {
+          dpup: "Move Key Selector Up",
+          dpleft: "Move Key Selector Left",
+          dpdown: "Move Key Selector Down",
+          dpright: "Move Key Selector Right",
+          a: "Press selected On-Screen Keyboard Key",
+          b: "Lock selected On-Screen Keyboard Key",
+        }, { title: "Basic Profile On-Screen Keyboard Mode" });
+      </script>
 
       **Wrap-up:**  
       This forms the foundation upon which a complete profile can be built.
