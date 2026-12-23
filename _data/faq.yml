@@ -216,13 +216,13 @@
       <script type="module">
         import { renderControllerSvg } from "./assets/js/controller-svg.js";
         renderControllerSvg("#basic-profile-mouse-mode", {
-          back: "Middle Mouse Button",
-          lefttrigger: "Left Mouse Button",
+          back: "Mouse Button 3",
+          lefttrigger: "Mouse Button 1",
           lefty: "Mouse y-Axis",
           leftx: "Mouse x-Axis",
-          dpup: "Scroll Up",
-          dpdown: "Scroll Down",
-          righttrigger: "Right Mouse Button",
+          dpup: "Scroll up",
+          dpdown: "Scroll down",
+          righttrigger: "Mouse Button 2",
         }, { title: "Basic Profile Mouse Mode" });
       </script>
 
@@ -241,12 +241,13 @@
       <script type="module">
         import { renderControllerSvg } from "./assets/js/controller-svg.js";
         renderControllerSvg("#basic-profile-on-screen-keyboard-mode", {
-          dpup: "Move Key Selector Up",
-          dpleft: "Move Key Selector Left",
-          dpdown: "Move Key Selector Down",
-          dpright: "Move Key Selector Right",
-          a: "Press selected On-Screen Keyboard Key",
-          b: "Lock selected On-Screen Keyboard Key",
+          dpup: "On-Screen Keyboard Key Selector up",
+          dpleft: "On-Screen Keyboard Key Selector left",
+          dpdown: "On-Screen Keyboard Key Selector down",
+          dpright: "On-Screen Keyboard Key Selector right",
+          a: "Press Selected On-Screen Keyboard Key ",
+          b: "Lock Selected On-Screen Keyboard Key",
+          y: "Release All On-Screen Keyboard Keys",
         }, { title: "Basic Profile On-Screen Keyboard Mode" });
       </script>
 
