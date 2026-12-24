@@ -653,21 +653,21 @@ html:not(.in-viewer) .page-header + .post-wrapper {
 }
 
 .viewer-dialog {
-    max-width: 80em;
-    max-height: 53em;
+    max-width: 95em;
+    max-height: 55em;
     z-index: 2;
     padding: unset !important;
     border: unset !important;
     background: unset;
 
     @media only screen and (orientation: landscape) {
-        width: 80%;
+        width: 95%;
         height: 95%;
     }
 
     @media only screen and (orientation: portrait) {
         width: 95%;
-        height: 65%;
+        height: 95%;
     }
 }
 
